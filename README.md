@@ -30,7 +30,10 @@ I build agentic AI systems and ERP integrations that run real business workflows
 Open-source skills for coding agents (Claude Code, Codex, Antigravity and others).
 
 | Skill | What it does |
-|
+|---|---|
+| [**job-hunt-outreach**](https://github.com/anaslari23/job-hunt-outreach) | Runs a full job hunt from your CV: finds openings, verifies them, builds a spreadsheet, applies and drafts cold emails with your approval. |
+| [**verify-before-done**](https://github.com/anaslari23/verify-before-done) | Makes the agent run and verify any code or config change before it reports the task as done. |
+| [**inventor-mindset**](https://github.com/anaslari23/inventor-mindset) | Pushes the agent past the obvious solution when building something new, with first-principles thinking. |
 
 ## Technical Toolkit
 
