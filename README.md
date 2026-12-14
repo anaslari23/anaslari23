@@ -1,20 +1,38 @@
 # Anas Lari
 
-**AI Engineer · Full-Stack Developer · Mobile Developer · Systems Architect**
+**AI Engineer · Agentic Systems · Odoo / ERP**
 
-I design and develop **intelligent systems**, **scalable backend architectures**, and **high-performance cross-platform applications**. My work integrates advanced AI capabilities with clean, reliable engineering to build practical, production-grade solutions.
+I build agentic AI systems and ERP integrations that run real business workflows, and publish open-source skills for coding agents.
 
----
+[LinkedIn](https://www.linkedin.com/in/anas-lari-2626aa247/) · [Portfolio](https://portfolio-anas-lari.vercel.app) · [Email](mailto:anaslari4work@gmail.com)
 
-###  About Me
+## About Me
 
 - Building **production-grade agentic AI systems** and **Odoo / ERP integrations**
 - Publishing open-source **agent skills** for coding agents like Claude Code, Codex and Antigravity
-- Portfolio: [portfolio-anas-lari.vercel.app](https://portfolio-anas-lari.vercel.app)
+- Also working across full-stack web, Flutter mobile and systems architecture
 
----
+## Featured Projects
 
-###  Technical Toolkit
+| Project | What it does | Stack |
+|---|---|---|
+| [**secure-x**](https://github.com/anaslari23/secure-x) | Scans a GitHub repo before you clone it, and alerts you when a repo you already have turns hostile. Local tray app. | Rust |
+| [**Splurter**](https://github.com/anaslari23/Splurter) | Continuity for Android and Mac: clipboard, notifications, calls, texts, files and screen over your Wi-Fi, end-to-end encrypted, no account or cloud. | Mac, Android |
+| [**Bridge**](https://github.com/anaslari23/bridge) | Local-first macOS overlay that routes work through browser tabs you explicitly connect, using your existing sessions and no provider API keys. | macOS |
+| [**Ghost**](https://github.com/anaslari23/ghost) | Free, open-source AI copilot for interviews, meetings and sales calls. Bring your own API key and pay only for tokens used. | Open source |
+| [**max-ai**](https://github.com/anaslari23/max-ai) | Multimodal personal assistant with voice-first UX, wake-word activation, face authentication and a 3D hologram interface. | Python |
+| [**Shin-OS**](https://github.com/anaslari23/Shin-OS) | A personal AI operating system that unifies voice intelligence, real-time perception and automation. | C |
+| [**Multi-Modal-Health-AI-Agent-Guide**](https://github.com/anaslari23/Multi-Modal-Health-AI-Agent-Guide) | Fuses symptoms, labs (OCR), imaging and vitals for explainable differential diagnosis and clinical reports. | Python |
+| [**kolkata-tour-ai**](https://github.com/anaslari23/kolkata-tour-ai) | Offline-capable, location-aware AI travel assistant for Kolkata. | Dart, Flutter |
+
+## Agent Skills
+
+Open-source skills for coding agents (Claude Code, Codex, Antigravity and others).
+
+| Skill | What it does |
+|
+
+## Technical Toolkit
 
 * **AI & Machine Learning**
   ![Python](https://img.shields.io/badge/Python-24292e?style=flat-square&logo=python&logoColor=white)
@@ -46,84 +64,3 @@ I design and develop **intelligent systems**, **scalable backend architectures**
   ![Redis](https://img.shields.io/badge/Redis-24292e?style=flat-square&logo=redis&logoColor=white)
   ![Docker](https://img.shields.io/badge/Docker-24292e?style=flat-square&logo=docker&logoColor=white)
   ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-24292e?style=flat-square&logo=githubactions&logoColor=white)
-
----
-
-<details>
-<summary><h3 style="display:inline">&nbsp;Expertise &amp; Focus (click to expand)</h3></summary>
-
-#### Artificial Intelligence & Machine Learning
-- **LLM Systems:** Development, fine-tuning, and prompt optimization.
-- **Computer Vision:** Face recognition, document analysis, forgery detection, and OCR pipelines.
-- **Reinforcement Learning:** Custom training environments and intelligent agent design.
-- **Performance:** Multimodal reasoning engines, dataset creation, and model quantization.
-
-#### Agentic AI & ERP
-- **Agentic Systems:** Autonomous, tool-using agents built for real business workflows.
-- **Odoo / ERP:** Module development and AI assistants embedded in ERP systems.
-- **Agent Skills:** Reusable skill packages that extend coding agents.
-
-#### Web & Backend Engineering
-- **Architecture:** Microservices, distributed systems, and real-time WebSocket communication.
-- **Backend APIs:** Robust service layers with FastAPI, Node.js/Express, and Laravel.
-- **Frontend UI/UX:** Component-driven, responsive applications with React and Next.js.
-- **Security & Data:** Secure JWT/OAuth2 authentication, task queues, and data pipeline management.
-
-#### Mobile Engineering
-- **Frameworks:** Production-grade Flutter apps using BLoC, Provider, and Riverpod.
-- **Cloud Integration:** Firebase Authentication, Firestore, and scalable Cloud Functions.
-- **Experience:** Custom animations, responsive layouts, and native platform integrations.
-
-#### Databases & DevOps
-- **Data Stores:** PostgreSQL, MySQL, Redis, and Firestore.
-- **Containerization:** Dockerized backend and AI workflows.
-- **CI/CD:** Automated build, test, and deploy pipelines using GitHub Actions.
-- **Infrastructure:** Linux server configuration, deployment, and systems administration.
-
-</details>
-
----
-
-###  Featured Projects
-
-| Project | What it is | Stack |
-|---|---|---|
-| [**max-ai**](https://github.com/anaslari23/max-ai) | Full-stack multimodal personal assistant with a voice-first UX, real-time wake-word activation, face authentication, retrieval-augmented intelligence and a 3D hologram interface. | Python |
-| [**SHIAN-OS**](https://github.com/anaslari23/SHIAN-OS) | A personal AI operating system that unifies voice intelligence, real-time perception and automation. | C |
-| [**Multi-Modal-Health-AI-Agent-Guide**](https://github.com/anaslari23/Multi-Modal-Health-AI-Agent-Guide) | MM-HIE Agent: fuses symptoms (NLP), labs (OCR), medical imaging and vitals for explainable differential diagnosis, risk scoring and clinical reports. | Python |
-| [**kolkata-tour-ai**](https://github.com/anaslari23/kolkata-tour-ai) | Offline-capable, location-aware AI travel assistant for exploring Kolkata. | Dart, Flutter |
-| [**air-keyboard**](https://github.com/anaslari23/air-keyboard) | Experimental virtual keyboard: type in the air using only your hands and a standard webcam. | Python |
-
----
-
-###  Featured: Agent Skills
-
-Open-source skills for coding agents (Claude Code, Codex, Antigravity and others).
-
-| Skill | What it does |
-|---|---|
-| [**job-hunt-outreach**](https://github.com/anaslari23/job-hunt-outreach) | Runs a full job hunt from your CV: finds openings, verifies them, builds a spreadsheet, applies and drafts cold emails with your approval. |
-| [**verify-before-done**](https://github.com/anaslari23/verify-before-done) | Makes the agent run and verify any code or config change before it reports the task as done. |
-| [**inventor-mindset**](https://github.com/anaslari23/inventor-mindset) | Pushes the agent past the obvious solution when building something new, with first-principles thinking. |
-
----
-
-###  Let's Connect
-
-<p align="left">
-  <a href="https://www.linkedin.com/in/anas-lari-2626aa247/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white" height="28" alt="LinkedIn" />
-  </a>
-  &nbsp;
-  <a href="https://github.com/anaslari23" target="_blank">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" height="28" alt="GitHub" />
-  </a>
-  &nbsp;
-  <a href="https://portfolio-anas-lari.vercel.app" target="_blank">
-    <img src="https://img.shields.io/badge/Portfolio-24292e?style=flat-square&logo=vercel&logoColor=white" height="28" alt="Portfolio" />
-  </a>
-  &nbsp;
-  <a href="mailto:anaslari4work@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=flat-square&logo=gmail&logoColor=white" height="28" alt="Gmail" />
-  </a>
-</p>
