@@ -1,6 +1,8 @@
+<p align="right"><a href="https://portfolio-anas-lari.vercel.app/">portfolio-anas-lari.vercel.app ↗</a></p>
+
 <img src="assets/hero.svg" alt="Pixel-art duck with headphones. hi, i'm anas. i build agents that do real work." width="100%">
 
-[linkedin](https://www.linkedin.com/in/anas-lari-2626aa247/) · [portfolio](https://portfolio-anas-lari.vercel.app) · [email](mailto:anaslari4work@gmail.com)
+[linkedin](https://www.linkedin.com/in/anas-lari-2626aa247/) · [email](mailto:anaslari4work@gmail.com)
 
 ## Making
 
