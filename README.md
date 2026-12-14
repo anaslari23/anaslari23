@@ -2,15 +2,43 @@
 
 [linkedin](https://www.linkedin.com/in/anas-lari-2626aa247/) · [portfolio](https://portfolio-anas-lari.vercel.app/) · [email](mailto:anaslari4work@gmail.com)
 
-## Making
+## Business integrations
 
 <pre>
-<a href="https://github.com/anaslari23/secure-x">secure-x</a>     scan a repo before you clone it
-<a href="https://github.com/anaslari23/Splurter">Splurter</a>     phone &lt;-&gt; mac, no cloud
-<a href="https://github.com/anaslari23/bridge">Bridge</a>       route work through your tabs
-<a href="https://github.com/anaslari23/ghost">Ghost</a>        open-source interview copilot
-<a href="https://github.com/anaslari23/max-ai">max-ai</a>       voice-first personal assistant
-<a href="https://github.com/anaslari23/Shin-OS">Shin-OS</a>      personal AI operating system
+<a href="https://github.com/anaslari23/Vinayak-Group-AI-assisted-procurement">procurement agent</a>   site requirement to vendor comparison, in chat
+<a href="https://github.com/anaslari23/face-attend">FaceAttend</a>          on-device face attendance for Odoo
+<a href="https://github.com/anaslari23/AI-Powered-Mutual-Fund-Advisory-Portfolio-Intelligence-System">fund advisor</a>        portfolio engine with MPT and Monte Carlo
+<a href="https://github.com/anaslari23/data-scrapper">bi-scraper</a>          local-LLM B2B data extraction pipeline
+</pre>
+
+## Research
+
+<pre>
+<a href="https://github.com/anaslari23/RepoMark">RepoMark</a>          cryptographic provenance for source code
+<a href="https://github.com/anaslari23/AI-EDA">AI EDA</a>            plain English to validated circuit design
+<a href="https://github.com/anaslari23/Medi-Sense">Medi-Sense</a>        multimodal medical triage
+<a href="https://github.com/anaslari23/CGPR">CGPR</a>              private NEET counselling RAG on Ollama
+<a href="https://github.com/anaslari23/urban-digital-twin-system">urban twin</a>        transport network policy simulator
+<a href="https://github.com/anaslari23/How-AI-Is-Built">How AI Is Built</a>   interactive lessons on building models
+</pre>
+
+## New builds
+
+<pre>
+<a href="https://github.com/anaslari23/secure-x">secure-x</a>    scan a repo before you clone it
+<a href="https://github.com/anaslari23/Splurter">Splurter</a>    phone &lt;-&gt; mac, no cloud
+<a href="https://github.com/anaslari23/bridge">Bridge</a>      route work through your tabs
+<a href="https://github.com/anaslari23/ghost">Ghost</a>       open-source interview copilot
+<a href="https://github.com/anaslari23/E2EE-chat">E2EE chat</a>   Signal-protocol encrypted messenger
+</pre>
+
+## Experiments
+
+<pre>
+<a href="https://github.com/anaslari23/air-keyboard">air-keyboard</a>      type in the air with a webcam
+<a href="https://github.com/anaslari23/EN-Library">Code in English</a>   English instructions to Python
+<a href="https://github.com/anaslari23/Shin-OS">Shin-OS</a>           personal AI operating system
+<a href="https://github.com/anaslari23/velocity-rush-arena">Velocity Rush</a>     arcade racing game
 </pre>
 
 ## Skills for coding agents
