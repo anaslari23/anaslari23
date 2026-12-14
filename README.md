@@ -52,6 +52,11 @@
 ## Tools
 
 <pre>
-python  pytorch  typescript  next.js  fastapi
-flutter  firebase  postgres  redis  docker  odoo
+languages   python · typescript · rust · swift · kotlin · dart
+ai          pytorch · tensorflow · opencv · ollama · faiss · mediapipe · onnx
+backend     fastapi · celery · sqlalchemy · postgres · pgvector · redis
+web         react · next.js · vite · tailwind · electron
+mobile      flutter · riverpod · swiftui · kotlin
+security    signal protocol · merkle trees · e2ee
+infra       docker · github actions
 </pre>
