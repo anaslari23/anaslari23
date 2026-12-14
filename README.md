@@ -2,7 +2,10 @@
 
 [linkedin](https://www.linkedin.com/in/anas-lari-2626aa247/) · [portfolio](https://portfolio-anas-lari.vercel.app/) · [email](mailto:anaslari4work@gmail.com)
 
-## Business integrations
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/h01-dark.svg">
+  <img src="assets/h01-light.svg" alt="business integrations" width="100%">
+</picture>
 
 <pre>
 <a href="https://github.com/anaslari23/Vinayak-Group-AI-assisted-procurement">procurement agent</a>   site requirement to vendor comparison, in chat
@@ -11,7 +14,10 @@
 <a href="https://github.com/anaslari23/data-scrapper">bi-scraper</a>          local-LLM B2B data extraction pipeline
 </pre>
 
-## Research
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/h02-dark.svg">
+  <img src="assets/h02-light.svg" alt="research" width="100%">
+</picture>
 
 <pre>
 <a href="https://github.com/anaslari23/RepoMark">RepoMark</a>          cryptographic provenance for source code
@@ -22,7 +28,10 @@
 <a href="https://github.com/anaslari23/How-AI-Is-Built">How AI Is Built</a>   interactive lessons on building models
 </pre>
 
-## New builds
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/h03-dark.svg">
+  <img src="assets/h03-light.svg" alt="new builds" width="100%">
+</picture>
 
 <pre>
 <a href="https://github.com/anaslari23/secure-x">secure-x</a>    scan a repo before you clone it
@@ -32,7 +41,10 @@
 <a href="https://github.com/anaslari23/E2EE-chat">E2EE chat</a>   Signal-protocol encrypted messenger
 </pre>
 
-## Experiments
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/h04-dark.svg">
+  <img src="assets/h04-light.svg" alt="experiments" width="100%">
+</picture>
 
 <pre>
 <a href="https://github.com/anaslari23/air-keyboard">air-keyboard</a>      type in the air with a webcam
@@ -41,7 +53,10 @@
 <a href="https://github.com/anaslari23/velocity-rush-arena">Velocity Rush</a>     arcade racing game
 </pre>
 
-## Skills for coding agents
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/h05-dark.svg">
+  <img src="assets/h05-light.svg" alt="skills for coding agents" width="100%">
+</picture>
 
 <pre>
 <a href="https://github.com/anaslari23/job-hunt-outreach">job-hunt-outreach</a>     cv -&gt; openings -&gt; applications
@@ -49,7 +64,10 @@
 <a href="https://github.com/anaslari23/inventor-mindset">inventor-mindset</a>      first principles over the obvious fix
 </pre>
 
-## Tools
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/h06-dark.svg">
+  <img src="assets/h06-light.svg" alt="tools" width="100%">
+</picture>
 
 <pre>
 languages   python · typescript · rust · swift · kotlin · dart

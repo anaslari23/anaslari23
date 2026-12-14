@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="30" viewBox="0 0 800 30" font-family="'SFMono-Regular',Consolas,Menlo,monospace">
+<text x="0" y="20" fill="#9a6700" font-size="13">05</text>
+<text x="30" y="20" fill="#1f2328" font-size="15" font-weight="700">skills for coding agents</text>
+<line x1="261" y1="15" x2="800" y2="15" stroke="#d0d7de" stroke-dasharray="2 5" stroke-width="2"/>
+</svg>
