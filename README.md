@@ -1,21 +1,8 @@
-<div align="center">
+# Anas Lari
 
-<img src="assets/portrait.png" width="460" alt="ASCII portrait of Anas Lari's avatar: a duck with headphones at a laptop" />
+**AI Engineer · Full-Stack Developer · Mobile Developer · Systems Architect**
 
-<img src="assets/wordmark.png" width="640" alt="ANAS LARI" />
-
-</div>
-
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&center=true&vCenter=true&width=500&height=40&lines=AI+Engineer;Full-Stack+Developer;Mobile+Developer;Systems+Architect&color=A9B1D6">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&center=true&vCenter=true&width=500&height=40&lines=AI+Engineer;Full-Stack+Developer;Mobile+Developer;Systems+Architect&color=24292E" alt="Typing SVG" />
-  </picture>
-
-  <p align="center">
-    I design and develop <strong>intelligent systems</strong>, <strong>scalable backend architectures</strong>, and <strong>high-performance cross-platform applications</strong>. My work integrates advanced AI capabilities with clean, reliable engineering to build practical, production-grade solutions.
-  </p>
-</div>
+I design and develop **intelligent systems**, **scalable backend architectures**, and **high-performance cross-platform applications**. My work integrates advanced AI capabilities with clean, reliable engineering to build practical, production-grade solutions.
 
 ---
 
